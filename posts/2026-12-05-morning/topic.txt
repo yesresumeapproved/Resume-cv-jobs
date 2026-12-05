@@ -1,0 +1,4 @@
+Theme: Role-specific - Data Analyst / Excel part 2: pivot, COUNT functions, explaining reports (morning interview reel) - 2026-12-05
+1. What is a Pivot Table? When do you use it?
+2. COUNT vs COUNTA vs COUNTIF?
+3. Your manager doesn't know Excel. How will you explain your report?
