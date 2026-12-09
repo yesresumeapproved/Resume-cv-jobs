@@ -1,0 +1,4 @@
+Theme: Role-specific - Software fresher / tech round part 2 (morning interview carousel) - 2026-12-09
+1. What is the difference between an Array and a Linked List?
+2. What happens when you type a URL in the browser and press Enter?
+3. You don't know the answer to a technical question. What do you say?

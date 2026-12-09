@@ -1,0 +1,23 @@
+Software fresher? 💻 These 3 tech round questions catch most freshers off guard 👇
+
+1️⃣ "What is the difference between an Array and a Linked List?"
+❌ "Both are used to store data."
+✅ Array = continuous memory, so reading by index is fast. Linked list = nodes joined by pointers, so insert/delete in the middle is easy, but searching goes one by one. Lots of reading → array. Frequent inserts → linked list.
+
+2️⃣ "What happens when you type a URL in the browser and press Enter?"
+❌ "The website opens."
+✅ DNS finds the server's IP → browser connects (HTTPS for security) → sends an HTTP request → server sends back HTML/CSS/JS → browser renders the page.
+
+3️⃣ "You don't know the answer. What do you say?"
+❌ Guessing confidently, or going silent.
+✅ "I haven't worked on this yet, so I don't want to guess. My understanding is… I'll read about it properly after this interview."
+
+💡 Interviewers check how you think, not just what you mugged up.
+
+Interview coming up? Get an ATS-friendly resume + cover letter for just ₹249 📄
+👉 DM "ORDER" or email yesresumeapproved@gmail.com
+
+Which question scares you most? Comment 👇
+Save this for your next interview 📌
+
+#interviewtips #technicalinterview #freshers #softwarefresher #jobsinindia #interviewquestions #fresherjobs #itjobs #campusplacement #codinginterview #hrinterview #careertips #resumetips #jobinterview
