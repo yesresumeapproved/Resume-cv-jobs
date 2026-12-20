@@ -1,0 +1,4 @@
+Theme: Role-specific - Data Analyst / Excel part 3: SUMIF/SUMIFS, checking a report before sending, chart for monthly trend (morning interview carousel) - 2026-12-20
+1. What is SUMIF / SUMIFS? Give an example.
+2. How do you check your report is correct before sending?
+3. Which chart will you use for a monthly sales trend? Why?

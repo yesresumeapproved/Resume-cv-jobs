@@ -1,0 +1,24 @@
+"I know Excel well, sir." 😶 That's NOT enough in a Data Analyst / MIS interview. Here are 3 Excel round questions freshers get wrong 👇
+
+1️⃣ What is SUMIF / SUMIFS?
+❌ "It is used to add numbers."
+✅ SUMIF adds values with one condition, SUMIFS with many. Example: Pune sales in March → =SUMIFS(Sales,Region,"Pune",Month,"Mar"). I use it in my monthly MIS for region-wise totals.
+💡 In SUMIFS the sum range comes first, in SUMIF it comes last.
+
+2️⃣ How do you check your report is correct before sending?
+❌ "I double-check everything."
+✅ Match the grand total with source data, check row count, blanks & duplicates, spot-check 4–5 rows, and find the reason for any big change vs last month.
+💡 Give a process, not "I am very careful".
+
+3️⃣ Which chart for a monthly sales trend?
+❌ "Pie chart, it looks nice."
+✅ Line chart – it shows the month-by-month trend. Bar/column to compare regions. Pie only for parts of one total.
+💡 Always say WHY the chart fits.
+
+📌 Save this for your next interview & share with a friend preparing for analyst roles.
+
+Interview coming up? Get an ATS-friendly resume + cover letter for just ₹249. DM "ORDER" 📩
+
+Which Excel question scares you most? Comment 👇
+
+#interviewtips #interviewquestions #dataanalyst #excelinterview #exceltips #hrinterview #freshers #fresherjobs #jobsinindia #mis #dataanalystjobs #careertips #jobsearch #resumetips #resumecvindia
