@@ -1,0 +1,4 @@
+Theme: Role-specific - Software fresher / tech round part 3: primary vs foreign key, Git, non-CS branch "why IT?" (morning interview carousel) - 2026-12-23
+1. What is the difference between a Primary Key and a Foreign Key?
+2. What is Git? Why do we use it?
+3. You studied Mechanical / ECE. Why IT?

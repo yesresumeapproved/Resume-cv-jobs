@@ -1,0 +1,21 @@
+Software fresher interview? 💻 These 3 tech round questions trip up most freshers 👇
+
+1️⃣ "What is the difference between a Primary Key and a Foreign Key?"
+❌ "Primary key is the main key, foreign key comes from outside."
+✅ A primary key uniquely identifies each row (no duplicates, no NULL), like student_id in the Students table. A foreign key points to another table's primary key, like student_id in the Marks table. It links the two tables.
+
+2️⃣ "What is Git? Why do we use it?"
+❌ "Git is GitHub. We upload our code there."
+✅ Git is a version control tool. It tracks every change, lets you go back if something breaks, and lets a team work together using branches. GitHub is just a website that hosts Git repos.
+
+3️⃣ "You studied Mechanical / ECE. Why IT?"
+❌ "Core jobs don't pay well. IT has better salary."
+✅ Talk about real interest + proof: when you started coding, what you learnt (Java, SQL…), and the projects on your resume.
+
+Interview coming up? 📄 Get an ATS-friendly resume + cover letter for just ₹249.
+👉 DM "ORDER" or email yesresumeapproved@gmail.com
+
+Which tech question scares you most? Comment 👇
+Save this 📌 and share with a friend in placement season 🔁
+
+#interviewtips #hrinterview #freshers #jobsinindia #interviewquestions #softwarefresher #itjobs #techinterview #placementpreparation #fresherjobs #interviewpreparation #codinginterview #campusplacement #careertips #resumetips
