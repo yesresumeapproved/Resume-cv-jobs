@@ -1,0 +1,23 @@
+Accounts / finance interview? 📒 3 questions freshers get wrong (and what to say instead) 👇
+
+1️⃣ "What is depreciation? Name two methods."
+❌ "Depreciation means the asset gets old."
+✅ It's the fall in value of a fixed asset over its useful life due to use and time. SLM = same amount every year. WDV = fixed % on the reducing book value, so more in early years.
+💡 Add a tiny example: laptop ₹60,000, 3-year life, no scrap → SLM ₹20,000/year.
+
+2️⃣ "Debit note vs credit note?"
+❌ "Both are the same, just different names."
+✅ Credit note = invoice amount goes DOWN (goods returned, discount, excess billed). Debit note = amount goes UP (seller under-billed).
+💡 Under GST, both are issued by the supplier and reported in GSTR-1.
+
+3️⃣ "March salary is unpaid on 31st March. What entry will you pass?"
+❌ "No entry. We'll record it when we pay."
+✅ 31 Mar: Salary A/c Dr, To Outstanding Salary A/c. When paid: Outstanding Salary A/c Dr, To Bank A/c. Expense belongs to March (accrual concept).
+
+Interview coming up? 📄 Get an ATS-friendly resume + cover letter for just ₹249.
+👉 DM "ORDER" or email yesresumeapproved@gmail.com
+
+Which accounts question scares you most? Comment 👇
+Save this 📌 and share with your B.Com friends 🔁
+
+#interviewtips #hrinterview #freshers #jobsinindia #interviewquestions #accountsjobs #financejobs #bcom #accountantjobs #commercestudents #interviewpreparation #fresherjobs #tally #careertips #resumetips
