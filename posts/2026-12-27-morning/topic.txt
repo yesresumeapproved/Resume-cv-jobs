@@ -1,0 +1,4 @@
+Theme: Role-specific - HR Recruiter part 3: Boolean search, candidate no-show, manager rejects every profile (morning interview carousel) - 2026-12-27
+1. What is Boolean search? Give an example.
+2. Candidate confirmed the interview but didn't show up. What will you do?
+3. The hiring manager rejects every profile you send. What will you do?
