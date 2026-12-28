@@ -1,0 +1,4 @@
+Theme: Mistakes candidates make - easy questions that quietly get you rejected: rate yourself out of 10, walk me through your resume, 3 jobs in 2 years (morning interview carousel) - 2026-12-28
+1. Rate yourself out of 10 in Excel.
+2. Walk me through your resume.
+3. You changed 3 jobs in 2 years. Why?
