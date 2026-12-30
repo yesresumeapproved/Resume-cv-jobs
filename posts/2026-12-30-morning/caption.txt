@@ -1,0 +1,24 @@
+Manager: "Sales dropped 20%. Find out why." You: "Umm… I'll make a dashboard?" 😶 3 data analyst questions freshers get wrong 👇
+
+1️⃣ "What is the difference between WHERE and HAVING?"
+❌ "Both are filters. Same thing."
+✅ "WHERE filters rows before grouping. HAVING filters groups after GROUP BY. E.g. WHERE city = 'Pune' keeps Pune orders; HAVING SUM(amount) > 50000 keeps only customers above ₹50,000."
+💡 Always add a 1-line example. It shows you have actually written SQL.
+
+2️⃣ "INNER JOIN vs LEFT JOIN?"
+❌ "JOIN combines two tables." …and stops there.
+✅ "INNER JOIN shows only rows that match in both tables. LEFT JOIN shows all rows of the left table, with NULL where there is no match. E.g. customers LEFT JOIN orders also shows customers who never ordered."
+💡 Draw two circles on paper if allowed. Clear answer in 10 seconds.
+
+3️⃣ "Sales dropped 20% this month. How will you find out why?"
+❌ "I'll make a dashboard."
+✅ "First I'll check the data is right — no missing days or duplicates. Then I'll break the drop by region, product and channel. Then compare with last month and last year, and check events like a price change or stock shortage."
+💡 Say your steps out loud: check data → break it down → find the cause.
+
+Interview coming up? 📄 Get an ATS-friendly resume + cover letter for just ₹249.
+👉 DM "ORDER" or email yesresumeapproved@gmail.com
+
+Which question scares you most? Comment 👇
+Save this 📌 and share with a friend preparing for a data analyst interview 🔁
+
+#interviewtips #dataanalyst #sqlinterview #interviewquestions #hrinterview #freshers #jobsinindia #dataanalystjobs #sql #excel #interviewpreparation #fresherjobs #placementpreparation #careertips #resumetips
